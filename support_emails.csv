@@ -1,0 +1,11 @@
+subject,body,label
+Payment issue with my invoice,I was charged twice this month. Please resolve my billing issue.,billing
+Unable to login to my account,"Every time I try to log in, it says incorrect password.",login
+Request to cancel subscription,Please cancel my subscription immediately.,subscription
+API integration not working,We are trying to connect via API but it's failing.,integration
+Account verification pending,I submitted documents but account verification is still pending.,verification
+Access blocked due to suspicious activity,My account has been locked. Please unblock it.,access_blocked
+General question about features,Can you explain how your product differs from competitors?,general
+Refund not received yet,I requested a refund last week but haven't received it.,billing
+Problem resetting password,The reset password link does not work. Please assist.,login
+Need help with subscription renewal,"My subscription expired, I want to renew my plan.",subscription
